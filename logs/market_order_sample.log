@@ -1,0 +1,6 @@
+2025-07-10 14:22:01 | DEBUG    | trading_bot.client | REQUEST  POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1752150121432, 'signature': 'a3f9c2e...'}
+2025-07-10 14:22:01 | INFO     | trading_bot.orders | Placing MARKET order | symbol=BTCUSDT side=BUY quantity=0.01
+2025-07-10 14:22:02 | DEBUG    | trading_bot.client | RESPONSE POST /fapi/v1/order | status=200 body={"orderId":3284719,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-testnet-abc123","price":"0","avgPrice":"67423.50","origQty":"0.01","executedQty":"0.01","cumQty":"0.01","cumQuote":"674.235","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1752150122018}
+2025-07-10 14:22:02 | INFO     | trading_bot.orders | MARKET order placed | orderId=3284719 status=FILLED
+2025-07-10 14:22:02 | INFO     | trading_bot.cli    | Order request | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None stop_price=None
+2025-07-10 14:22:02 | INFO     | trading_bot.cli    | Order completed successfully | orderId=3284719
